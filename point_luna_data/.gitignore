@@ -1,0 +1,39 @@
+# Environment variables
+.env
+
+# BigQuery credentials
+credentials/
+*-key.json
+service-account.json
+
+# Generated data (now stored in BigQuery, not local files)
+data/
+output/
+exports/
+*.csv
+*.json.bak
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Database files
+*.db
+*.sqlite
+*.parquet
