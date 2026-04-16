@@ -1,39 +1,48 @@
 # Environment variables
 .env
-
-# BigQuery credentials
-credentials/
-*-key.json
-service-account.json
-
-# Generated data (now stored in BigQuery, not local files)
-data/
-output/
-exports/
-*.csv
-*.json.bak
+.env.local
+.env.*.local
 
 # Python
 __pycache__/
 *.py[cod]
 *$py.class
-.venv/
-venv/
-env/
-*.egg-info/
-dist/
+*.so
+.Python
 build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
 
-# macOS
-.DS_Store
+# Virtual environments
+venv/
+ENV/
+env/
 
 # IDE
 .vscode/
 .idea/
 *.swp
 *.swo
+*~
 
-# Database files
-*.db
-*.sqlite
-*.parquet
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# BigQuery
+*.bq
